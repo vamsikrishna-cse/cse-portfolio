@@ -1,4 +1,4 @@
-Hi, I'm Vamsi Krishna 👋
+Hi, I'm Vamsi Krishna 
 
 🎓 B.Tech Computer Science Engineering Student | 2027
 

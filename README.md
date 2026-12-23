@@ -17,7 +17,7 @@ Technical Skills
 - Git and GitHub
 - Software Development
 - Database Management
-- HTML and CSS (Learning)
+- HTML and CSS 
 
 Career Interests
 

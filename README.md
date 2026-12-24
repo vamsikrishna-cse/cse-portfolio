@@ -27,11 +27,11 @@ Career Interests
 
 Projects
 
-🚀 Python Projects – Coming Soon
+🚀 Python Projects 
 
-💻 Software Development Projects – Coming Soon
+💻 Software Development Projects
 
-📊 SQL and Product Analytics – Coming Soon
+📊 SQL and Product Analytics 
 
 Education
 
@@ -41,7 +41,6 @@ Graduation Year: 2027
 
 Connect With Me
 
-LinkedIn: www.linkedin.com/in/
-r-vamsi-krishna-a7
+LinkedIn: https://www.linkedin.com/in/r-vamsi-krishna-a54383411/
 
 
